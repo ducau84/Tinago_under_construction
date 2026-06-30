@@ -1,0 +1,55 @@
+.footer{
+
+    background:#050505;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    padding:60px 0;
+
+}
+
+.footerContent{
+
+    text-align:center;
+
+}
+
+.footerLogos{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:50px;
+
+    margin-bottom:30px;
+
+}
+
+.footerLogos img:first-child{
+
+    width:170px;
+
+}
+
+.footerLogos img:last-child{
+
+    width:120px;
+
+}
+
+.footer p{
+
+    color:#d7d7d7;
+
+    margin-bottom:18px;
+
+}
+
+.footer small{
+
+    color:#8d8d8d;
+
+}

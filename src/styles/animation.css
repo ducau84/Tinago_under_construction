@@ -1,0 +1,72 @@
+[data-reveal]{
+    opacity:0;
+    transform:translateY(40px);
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+[data-reveal].revealed{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.fade-in{
+    animation:fadeIn .8s ease forwards;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+.slide-up{
+    animation:slideUp .7s ease forwards;
+}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hover-lift{
+
+    transition:.35s ease;
+
+}
+
+.hover-lift:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.glow:hover{
+
+    box-shadow:
+        0 0 0 1px rgba(245,130,32,.35),
+        0 0 30px rgba(245,130,32,.25);
+
+}
