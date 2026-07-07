@@ -12,12 +12,13 @@ export default function CompanyCard({
   person,
   whatsapp,
   facebook,
-  instagram
+  instagram,
+  variant = "cattle"
 }) {
 
   return (
 
-    <article className="companyCard">
+    <article className={`companyCard companyCard--${variant}`}>
 
       <img
         src={logo}
@@ -37,37 +38,38 @@ export default function CompanyCard({
         Contactar por WhatsApp
       </a>
 
-      {(facebook || instagram) && (
+      <div
+        className={`socialLinks${facebook || instagram ? "" : " socialLinks--empty"}`}
+        aria-hidden={facebook || instagram ? undefined : "true"}
+      >
 
-        <div className="socialLinks">
+        {facebook && (
 
-          {facebook && (
+          <a
+            href={facebook}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Facebook de ${company}`}
+          >
+            <FaFacebookF />
+          </a>
 
-            <a
-              href={facebook}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FaFacebookF />
-            </a>
+        )}
 
-          )}
+        {instagram && (
 
-          {instagram && (
+          <a
+            href={instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Instagram de ${company}`}
+          >
+            <FaInstagram />
+          </a>
 
-            <a
-              href={instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FaInstagram />
-            </a>
+        )}
 
-          )}
-
-        </div>
-
-      )}
+      </div>
 
     </article>
 

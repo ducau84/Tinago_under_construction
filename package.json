@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Landing oficial Tinago & Lodeseba",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "vite --configLoader native",
+    "build": "vite build --configLoader native",
     "preview": "vite preview",
     "lint": "eslint . --ext js,jsx"
   },

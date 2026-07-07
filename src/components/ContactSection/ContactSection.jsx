@@ -1,7 +1,6 @@
 import "./ContactSection.css";
 
 import CompanyCard from "../CompanyCard/CompanyCard";
-import CompanyCard1 from "../CompanyCard/CompanyCard1";
 
 import tinago from "../../assets/logos/tinago.png";
 import lodeseba from "../../assets/logos/lodeseba.png";
@@ -29,13 +28,15 @@ export default function ContactSection(){
                         whatsapp="5492926493516"
                         facebook="https://www.facebook.com/tinagoab/"
                         instagram="https://www.instagram.com/tinagoab/"
+                        variant="cattle"
                     />
 
-                    <CompanyCard1
+                    <CompanyCard
                         logo={lodeseba}
                         company="Lodeseba"
                         person="Damián Frank"
                         whatsapp="5492926492276"
+                        variant="pigs"
                     />
 
                 </div>

@@ -47,11 +47,11 @@ export default function Features(){
 
           {
 
-            items.map((item,index)=>(
+            items.map((item)=>(
 
               <article
                 className="feature"
-                key={index}
+                key={item.title}
               >
 
                 <div className="icon">
